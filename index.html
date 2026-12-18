@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" manifest="cache.appcache">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title> Big Megoo Gamer Zone 01003810764 PS4 Pro Kern R/W</title>
+<title>Big Megoo Gamer Zone 01003810764 PS4 Pro Kern R/W<</title>
 <style>
   *{-webkit-box-sizing:border-box;box-sizing:border-box}
   html,body{margin:0;height:100%;background:#0c1118;color:#eef3f7;
@@ -36,7 +36,7 @@
 <body>
 <div id="state"></div><div id="out"></div>
 <main>
-  <h1>PS4 Pro Kern R/W by Big Megoo Gamer Zone 01003810764</h1>
+  <h1>Big Megoo Gamer Zone 01003810764 PS4 Pro Kern R/W<</h1>
   <button id="henbtn" disabled>WAIT</button>
   <button id="goldbtn" disabled>WAIT</button>
   <div id="rail"><div id="fill"></div></div>
@@ -297,49 +297,6 @@
   }
   hb.onclick=function(){run(hb,"hen");};
   gb.onclick=function(){run(gb,"goldhen");};
-    }
-
-    var ac = window.applicationCache;
-
-    function cacheReady() {
-        setCache("cached -- offline ready", true);
-        showPicker(supported);
-    }
-    function cacheError() {
-        if (ac.status === ac.IDLE) return cacheReady();
-        setCache("cache unavailable -- reconnect and reload", false);
-        showPicker(supported);
-    }
-    function cacheUpdated() {
-        try { ac.swapCache(); } catch (e) {}
-        setCache("update downloaded", true);
-        promptReload();
-    }
-    function cacheDownloading() {
-        setCache("caching for offline...", false);
-        $("picker").style.display = "none";
-    }
-
-    if (!ac) {
-        setCache("offline caching not supported", false);
-        showPicker(supported);
-    } else {
-        ac.addEventListener("downloading", cacheDownloading, false);
-        ac.addEventListener("progress", function (e) {
-            if (e && e.total) setCache("caching " + Math.round(e.loaded / e.total * 100) + "%", false);
-        }, false);
-        ac.addEventListener("cached",      cacheReady,    false);
-        ac.addEventListener("noupdate",    cacheReady,    false);
-        ac.addEventListener("updateready", cacheUpdated,  false);
-        ac.addEventListener("error",       cacheError,    false);
-        ac.addEventListener("obsolete",    cacheError,    false);
-
-        if      (ac.status === ac.UPDATEREADY)  cacheUpdated();
-        else if (ac.status === ac.IDLE)         cacheReady();
-        else if (ac.status === ac.DOWNLOADING)  cacheDownloading();
-        else if (!navigator.onLine || ac.status === ac.OBSOLETE) cacheError();
-        else setCache("checking cache...", false);
-    }
 })();
 </script>
 
