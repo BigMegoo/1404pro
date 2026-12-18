@@ -1,0 +1,34 @@
+CACHE MANIFEST
+# v1
+# Generated on 2026-12-18 03:35:56.309114
+
+CACHE:
+.gitattributes
+chain_afunix.js
+core.js
+fw14_patch_kexec_1404.js
+h.html
+hen.bin
+index.html
+int64.js
+kpayload.bin
+mem.js
+payload.bin
+ps4_offsets.js
+rpc_worker.js
+bin/goldhen_b19.bin
+patches/1404patch.bin
+patches/hen_1404_v2.bin
+stages/00_afx_probe.js
+stages/00_afx_race.js
+stages/00_afx_reclaim.js
+stages/00_afx_samezone.js
+stages/00_pro_poolforce.js
+stages/00_pro_recon.js
+stages/00_pro_sweep.js
+stages/01_fire_bh.js
+stages/01_fire_bh_bn_map_lane.js
+stages/02_hen_def.js
+
+NETWORK:
+*
