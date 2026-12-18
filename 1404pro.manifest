@@ -1,13 +1,14 @@
 CACHE MANIFEST
 # v1
-# Generated on 2026-12-18 03:35:56.309114
+# Generated on 2026-12-18 04:45:25.862713
 
 CACHE:
 .gitattributes
+1404pro.manifest
+Cache.html
 chain_afunix.js
 core.js
 fw14_patch_kexec_1404.js
-h.html
 hen.bin
 index.html
 int64.js
